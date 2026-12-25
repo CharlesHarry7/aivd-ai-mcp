@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CharlesHarry7/aivd-ai-video",
+  "title": "AIVD.ai AI Video Models & Pricing",
+  "description": "Read-only MCP for AI video models (Seedance, Kling, Veo, Sora), credit cost & pricing.",
+  "websiteUrl": "https://aivd.ai",
+  "repository": {
+    "url": "https://github.com/CharlesHarry7/aivd-ai-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aivd.ai/api/mcp"
+    }
+  ]
+}
